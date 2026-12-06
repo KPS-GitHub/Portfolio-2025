@@ -11,6 +11,7 @@ import PortfolioShowcase from '../components/PortfolioShowcase/portfolio-showcas
 import AboutMeSec from '../components/about-me';
 import FadeIn from '../components/fadeIn';
 import TagFrequencyChart from '../components/PortfolioShowcase/PortfolioDataVis/ps-tag-freq-chart';
+import SectionTitle from '../components/section-title';
 
 class RootIndex extends React.Component {
   render() {
@@ -43,6 +44,7 @@ class RootIndex extends React.Component {
             <TagFrequencyChart entries={portEntries} />
           </FadeIn>
           {/* <ArticlePreview posts={posts} /> */}
+          <SectionTitle title="Data Analysis portfolio coming very soon" subtitle="" />
         </div>
 
       </Layout>
