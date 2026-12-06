@@ -68,7 +68,7 @@ const TagFrequencyChart = ({ entries }) => {
 
   return (
     <div className="w-full">
-      <SectionTitle title="Portfolio Tech Distribution*" subtitle="*in-progress content loading, many more projects from my career-so-far coming soon" targetId={'tag-freq-chart'} />
+      <SectionTitle title="Web Dev Portfolio Tech Distribution" subtitle="" targetId={'tag-freq-chart'} />
       {/* <h2 className="text-2xl font-bold mb-4">Technology Tag Distribution</h2> */}
       <div className="h-96" 
         style={{ 
