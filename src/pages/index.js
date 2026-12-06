@@ -51,6 +51,9 @@ class RootIndex extends React.Component {
           <br />
           <br />
           <br />
+          <br />
+          <br />
+          <br />
         </div>
 
       </Layout>
