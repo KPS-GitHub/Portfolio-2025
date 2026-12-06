@@ -31,29 +31,22 @@ class RootIndex extends React.Component {
           <FadeIn delay={500}>
             <AboutMeSec me={me} />
           </FadeIn>
-          <br />
-          <br />
-          <br />
+
           <FadeIn delay={750}>
             <PortfolioShowcase entries={portEntries} />
           </FadeIn>
-          <br />
-          <br />
-          <br />
+
           <FadeIn delay={750}>
             <TagFrequencyChart entries={portEntries} />
           </FadeIn>
           {/* <ArticlePreview posts={posts} /> */}
-          <br />
-          <br />
-          <br />
+
           <SectionTitle title="*Data Analysis portfolio coming very soon*" subtitle="" />
           <br />
           <br />
           <br />
           <br />
-          <br />
-          <br />
+  
         </div>
 
       </Layout>
