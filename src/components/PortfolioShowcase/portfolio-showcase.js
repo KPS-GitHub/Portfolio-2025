@@ -7,7 +7,7 @@ const PortfolioShowcase = ({ entries }) => {
 
     return (
         <div className={styles.outerWrap}>
-            <SectionTitle title="Professional Portfolio*" subtitle="*in-progress content loading, many more projects from my career-so-far coming soon" targetId={'portfolio'} />
+            <SectionTitle title="Professional Web Dev Portfolio" subtitle="" targetId={'portfolio'} />
             <div className={`${styles.wrap} container`}>
                 <PortfolioShowcaseSlider entries={entries}/>
             </div>
