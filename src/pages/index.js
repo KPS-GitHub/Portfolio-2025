@@ -44,7 +44,13 @@ class RootIndex extends React.Component {
             <TagFrequencyChart entries={portEntries} />
           </FadeIn>
           {/* <ArticlePreview posts={posts} /> */}
-          <SectionTitle title="Data Analysis portfolio coming very soon" subtitle="" />
+          <br />
+          <br />
+          <br />
+          <SectionTitle title="*Data Analysis portfolio coming very soon*" subtitle="" />
+          <br />
+          <br />
+          <br />
         </div>
 
       </Layout>
